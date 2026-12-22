@@ -50,7 +50,9 @@
 | 只改这一次 | `造境 本次 极速 迭代关，画一张雨后车站的海报` |
 | 恢复审阅、迭代关 | `造境 恢复默认` |
 
-「直接画」沿用当前模式。「不用审」按直出处理，「不用审，只给成品」按极速处理。个人偏好保存在 `~/.agents/soul-creative-brief/settings.json`，只记模式和迭代开关。查看设置不会创建文件。无法读取或格式有误时，助手会说明原因并先用内置默认。
+「直接画」沿用当前模式。「不用审」按直出处理，「不用审，只给成品」按极速处理。
+
+个人偏好保存在造境技能目录里，`settings.json` 和 `SKILL.md` 放在一起。安装了用户级造境时，各入口共用 `~/.agents/skills/soul-creative-brief/settings.json`。仅使用项目安装或源码时，设置跟随实际加载的技能目录。文件只记模式和迭代开关。查看设置不会创建文件。无法读取或格式有误时，助手会说明原因并先用内置默认。
 
 **三档都能开[自动迭代](skills/soul-creative-brief/references/style-library.md#自动迭代)。** 每个适用项都要达到 8.5/10，点名细节和硬要求也要通过。达标即停，每件首稿后最多再修 3 轮。组图只修未过的图，一条视频从定帧到成片共用 3 轮。到上限仍未达标，就给出最佳候选和差距，等用户决定是否继续。
 
@@ -65,7 +67,7 @@
 
 `~` 代表用户主目录。安装后可在 Codex CLI 或编辑器扩展中输入 `$soul-creative-brief` 点名调用。没有出现时，先检查是否多套了一层目录，再重启 Codex。详见 [Codex 技能说明](https://learn.chatgpt.com/docs/build-skills)。
 
-更新已有安装时，保留自己的 `styles/`，更新 `SKILL.md`、`agents/` 和 `references/` 即可。
+更新已有安装时，保留自己的 `settings.json` 和 `styles/`，更新 `SKILL.md`、`agents/`、`references/` 和技能目录下的 `.gitignore`。
 
 ## 用造境做什么
 
@@ -100,7 +102,7 @@ soul-creative-brief/
 
 **收录文字、保存参考图、把图片交给生成工具，分别由用户决定。** 新提炼前会先确认是否留图。平时默认用文字传达画风，已保存的样本可用于对照验收。
 
-仓库的 [忽略规则](skills/soul-creative-brief/styles/.gitignore) 让 Git 默认跳过个人档案和参考图。直接复制或压缩整个文件夹仍会带上这些资料，分享前请检查内容。
+Git 默认跳过[个人设置](skills/soul-creative-brief/.gitignore)和[风格档案与参考图](skills/soul-creative-brief/styles/.gitignore)。直接复制或压缩整个文件夹仍会带上这些资料，分享前请检查内容。
 
 ## 开源许可
 
